@@ -79,30 +79,30 @@ Design No. | Objective | Score Allocated | Justification for the Score
 
 | **Movement of panel** | **Subsystem 2** |**Subsystem 3** | **Subsystem 4**|              
 |---------------------- |-----------------|----------------|----------------|
-| Spatial               |                 |                |                | 
-| Data                  |                 |                |                |
+| Spatial               |        ✅         |                |                | 
+| Data                  |                 |       ✅         |       ✅         |
 | Material              |                 |                |                |
 
  ## 5.6.2
 
 | **Display**           | **Subsystem 1** |**Subsystem 3** | **Subsystem 4**|              
 |---------------------- |-----------------|----------------|----------------|
-| Spatial               |                 |                |                | 
-| Data                  |                 |                |                |
+| Spatial               |       ✅          |                |                | 
+| Data                  |                 |       ✅         |       ✅         |
 | Material              |                 |                |                |
 
 ## 5.6.3
 
 | **Technological integration** | **Subsystem 1** |**Subsystem 2** | **Subsystem 4**|              
 |---------------------- |-----------------|----------------|----------------|
-| Spatial               |                 |                |                | 
-| Data                  |                 |                |                |
+| Spatial               |                 |       ✅         |                | 
+| Data                  |       ✅          |                |          ✅      |
 | Material              |                 |                |                |
 
 ## 5.6.4
 
 | **Indication**        | **Subsystem 1** |**Subsystem 2** | **Subsystem 3**|              
 |---------------------- |-----------------|----------------|----------------|
-| Spatial               |                 |                |                | 
-| Data                  |                 |                |                |
+| Spatial               |                 |       ✅         |                | 
+| Data                  |         ✅        |                |          ✅      |
 | Material              |                 |                |                |
