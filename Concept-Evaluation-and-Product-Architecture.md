@@ -21,10 +21,11 @@ Total |   | 0 | -8 | -15 | -1 | -10
 
 
 ## 5.1 JUSTIFICATIONS FOR SCORE GIVEN
+ 
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here's the information presented as a table:</p>
+ 
 
 Design No. | Objective | Score Allocated | Justification for the Score
 -- | -- | -- | --
@@ -35,25 +36,28 @@ Design No. | Objective | Score Allocated | Justification for the Score
   | Cost | 0 | Datum
 2 | Water resistant | 2 | Moderately water resistant
   | Ease of Use | -3 | A bit complicated to use
-  | Weight | -2 | Due to heavy subparts the model is heavy
-  | Use of Standard Parts | 5 | Standard parts are used ensuring great quality
+  | Weight | -2 | Due to heavy subparts, the model is heavy
+  | Use of Standard Parts | 5 | Standard parts are used, ensuring great quality
   | Cost | -3 | Cost is quite high as standard parts are used
 3 | Water resistant | -5 | The system has limited water resistance due to the wooden frame
   | Ease of Use | -3 | The system is relatively easy to use due to the dual-axis motor
   | Weight | -5 | Moderate weight due to the wooden frame and dual-axis motor
-  | Use of Standard Parts | 6 | Standard parts are used, making it easy to find replacements or upgrades
-  | Cost | -4 | The system has moderate to high cost due to the dual-axis motor
-4 | Water resistant | 0 | The buzzer and LEDs are unlikely to be water-resistant unless sealed
+  | Use of Standard Parts | 6 | Uses standard parts, making it easy to find replacements or upgrades
+  | Cost | -4 | The system has a moderate to high cost due to the dual-axis motor
+4 | Water resistant | 0 | The buzzer and LEDs are unlikely to be water-resistant unless sealed appropriately
   | Ease of Use | -3 | Plastic frames are lightweight and easy to handle or modify
   | Weight | 0 | The plastic frame ensures a lightweight design compared to metal alternatives
   | Use of Standard Parts | 6 | Ensures ease of replacement, availability, and compatibility
-  | Cost | -4 | Arduino Mega 2560 is cost-effective for its functionality, but may be overkill for simpler projects
+  | Cost | -4 | Arduino Mega 2560 is cost-effective for its functionality, but it might be overkill for simpler projects
+5 | Water resistant | -9 | The system isn’t water-resistant
+  | Ease of Use | 0 | Similar to Design 1
+  | Weight | 5 | Heavier than Design 1
+  | Use of Standard Parts | -6 | No standard parts are used
+  | Cost | -4 | Cost is high
 
 </body></html><!--EndFragment-->
 </body>
 </html>
-
-
 
 
 
