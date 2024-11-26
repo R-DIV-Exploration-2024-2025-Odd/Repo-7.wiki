@@ -23,9 +23,10 @@ Total |   | 0 | -8 | -15 | -1 | -10
 ## 5.1 JUSTIFICATIONS FOR SCORE GIVEN
  
 
+ 
 <html>
 <body>
- 
+<!--StartFragment--><html><head></head><body><p>Here is the information formatted into a clear table:</p>
 
 Design No. | Objective | Score Allocated | Justification for the Score
 -- | -- | -- | --
@@ -59,8 +60,6 @@ Design No. | Objective | Score Allocated | Justification for the Score
 </body>
 </html>
 
-
-
 ## 5.2 SELECTED DESIGN
 ![design 1](https://github.com/user-attachments/assets/9f8b0d54-fb67-4358-bae3-bd7c659663a6)
 ## 5.3 PRODUCT ARCHITECTURE
@@ -83,24 +82,24 @@ Design No. | Objective | Score Allocated | Justification for the Score
 
 | **Movement of panel** | **Subsystem 2** |**Subsystem 3** | **Subsystem 4**|              
 |---------------------- |-----------------|----------------|----------------|
-| Spatial               |        ✅         |                |                | 
-| Data                  |                 |       ✅         |       ✅         |
+| Spatial               |       ✅          |                |                | 
+| Data                  |                 |      ✅          |   ✅             |
 | Material              |                 |                |                |
 
  ## 5.6.2
 
 | **Display**           | **Subsystem 1** |**Subsystem 3** | **Subsystem 4**|              
 |---------------------- |-----------------|----------------|----------------|
-| Spatial               |       ✅          |                |                | 
-| Data                  |                 |       ✅         |       ✅         |
+| Spatial               |         ✅        |                |                | 
+| Data                  |                 |          ✅      |       ✅         |
 | Material              |                 |                |                |
 
 ## 5.6.3
 
 | **Technological integration** | **Subsystem 1** |**Subsystem 2** | **Subsystem 4**|              
 |---------------------- |-----------------|----------------|----------------|
-| Spatial               |                 |       ✅         |                | 
-| Data                  |       ✅          |                |          ✅      |
+| Spatial               |                 |        ✅        |                | 
+| Data                  |          ✅       |                |      ✅          |
 | Material              |                 |                |                |
 
 ## 5.6.4
@@ -108,5 +107,5 @@ Design No. | Objective | Score Allocated | Justification for the Score
 | **Indication**        | **Subsystem 1** |**Subsystem 2** | **Subsystem 3**|              
 |---------------------- |-----------------|----------------|----------------|
 | Spatial               |                 |       ✅         |                | 
-| Data                  |         ✅        |                |          ✅      |
+| Data                  |         ✅        |                |        ✅        |
 | Material              |                 |                |                |
